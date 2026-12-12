@@ -1,0 +1,15 @@
+Labelled counts and twin rows / exhaustive unordered-edge readback
+k r t x n sample edges packet_colours
+4 3 3 96 99 even 4851 4
+4 3 3 96 99 single 4851 1
+4 3 3 96 99 irregular 4851 1
+12 4 6 384 390 even 75855 12
+12 4 6 384 390 single 75855 1
+12 4 6 384 390 irregular 75855 7
+28 4 6 896 902 even 406351 28
+28 4 6 896 902 single 406351 1
+28 4 6 896 902 irregular 406351 17
+32 6 15 1536 1551 even 1202025 32
+32 6 15 1536 1551 single 1202025 1
+32 6 15 1536 1551 irregular 1202025 18
+PASS finite illustrations
