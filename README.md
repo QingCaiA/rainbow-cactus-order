@@ -40,7 +40,7 @@ For every real $M\ge0$, eventually $M g(\mathrm{Chain},k)<g(\mathrm{Flower},k)$.
 
 The [general upper bound](Rainbow/Results.lean#L44) applies to graphs admitting no partition into two induced forests with crossing degree at most one on the first side. An [equal-packet construction](Rainbow/Bundle.lean) realizes all counts while giving each outside vertex one colour on all its edges into a reserved clique. On the lower-bound side, [root_choice](Rainbow/Roots.lean) supplies vertices supporting prescribed cycles after deletions. The [two-edge case](Rainbow/Twins.lean) can require moving an attachment point around a cycle.
 
-The order of the chain itself remains undetermined here. We do not classify all cacti or all graphs of degeneracy two, optimize constants or prove uniform lower bounds for arbitrary growing targets. The [literature audit](PRIORITY.md) cannot certify global priority or first formalization. This work has not been peer reviewed.
+This paper gives an upper bound for the three-triangle chain. The follow-up linked above establishes the matching order $(k^4/\ln k)^{1/3}$. We do not classify all cacti or all graphs of degeneracy two, optimize constants or prove uniform lower bounds for arbitrary growing targets. The [literature audit](PRIORITY.md) cannot certify global priority or first formalization. This work has not been peer reviewed.
 
 ## Reproduction
 
