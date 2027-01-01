@@ -1,8 +1,10 @@
-# Rainbow cacti with prescribed colour counts
+# Rainbow quota thresholds for cycles joined at vertices or by paths
 
 [中文说明](README.zh-CN.md) · [Research paper](PAPER.md) · [Theorem map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Lean transcript](verification/check.txt)
 
-**Any two cycles meeting at one vertex or joined by a path have the triangle threshold order. With three cycles the order can already depend on where they meet.**
+For two fixed cycles sharing one vertex or joined by a path of fixed positive length, the rainbow avoidance threshold has the same order as for a triangle, $\sqrt{k^3/\ln k}$. Three triangles retain this order when they share a centre. Joining them in a chain at two distinct vertices gives a strictly smaller order.
+
+Subsequent work gives matching bounds for [the three-triangle chain](https://github.com/QingCaiA/rainbow-cactus-chains) and treats additional cases of [bouquets at distance two](https://github.com/QingCaiA/rainbow-cycle-corridors).
 
 Write $g(H,k)$ for the least $N$ such that for every $n\ge N$ and every ordered vector of $k$ nonnegative counts summing to $\binom n2$, there is an edge colouring of $K_n$ with exactly these counts and no rainbow $H$. Use infinity if necessary. Copies need not be induced. Their edges must have pairwise different colours across the entire copy. See [Wu and Yan, Definition 1.3 and Question 1.5](https://arxiv.org/pdf/2309.05606v1#page=2).
 
